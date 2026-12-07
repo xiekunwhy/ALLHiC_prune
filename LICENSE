@@ -1,9 +1,7 @@
 BSD 3-Clause License
 
 Copyright (c) 2021, Shengcheng Zhang
-    (original ALLHiC_extensions ALLHiC_prune, https://github.com/sc-zhang/ALLHiC_extensions)
 Copyright (c) 2026, xiekunwhy
-    (modifications in this repository, https://github.com/xiekunwhy/ALLHiC_prune)
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -30,3 +28,8 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+The original ALLHiC_prune implementation is part of ALLHiC_extensions
+(https://github.com/sc-zhang/ALLHiC_extensions), Copyright (c) 2021 Shengcheng
+Zhang, and of AllHiC (https://github.com/tangerzhang/ALLHiC). The
+modifications in this repository are described in README.md.
