@@ -22,8 +22,8 @@ This repository contains:
 >
 > Everything beyond the upstream source — the bug fixes, the new command-line options, the
 > performance work, the static build and the tests — was written with the assistance of an
-> **AI coding agent** (DeepSeek Harness, `deepseek-flash` model), and reviewed, built and
-> validated by [@xiekunwhy](https://github.com/xiekunwhy).
+> **AI coding agent** (DeepSeek Harness, `deepseek-flash` and Gemini 4 neon models), and
+> reviewed, built and validated by [@xiekunwhy](https://github.com/xiekunwhy).
 >
 > Upstream is licensed under BSD-3-Clause (Copyright © 2021 Shengcheng Zhang); the same license
 > is kept here — see [LICENSE](LICENSE). Upstream remains the authoritative implementation.
@@ -238,7 +238,7 @@ If this tool contributes to a publication, please cite the AllHiC paper
 Copyright © 2021 Shengcheng Zhang）。
 
 除上游原始代码外的修复、新增命令行参数、性能优化、静态编译与测试，均由 AI 编码助手
-（DeepSeek Harness，`deepseek-flash` 模型）辅助完成，并经 [@xiekunwhy](https://github.com/xiekunwhy)
+（DeepSeek Harness，`deepseek-flash` 与 Gemini 4 neon 模型）辅助完成，并经 [@xiekunwhy](https://github.com/xiekunwhy)
 审核、编译与验证。
 
 主要改动：
