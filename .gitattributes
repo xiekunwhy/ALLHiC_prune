@@ -1,0 +1,4 @@
+* text=auto eol=lf
+bin/ALLHiC_prune binary
+*.bam binary
+*.bai binary

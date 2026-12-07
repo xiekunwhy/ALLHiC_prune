@@ -1,0 +1,17 @@
+# Build outputs
+/build/
+*.o
+*.a
+*.so
+
+# Local dependency prefix produced by scripts/build_static.sh
+/.deps/
+/deps/
+
+# Test scratch space
+/tests/tmp/
+
+# Editor / OS noise
+*.swp
+.DS_Store
+Thumbs.db
